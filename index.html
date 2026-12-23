@@ -13,12 +13,13 @@
   <meta property="og:description" content="A quiet private room where raw ideas breathe, collide, and grow into finished work." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <script type="module" crossorigin src="./assets/index-BMsixGE1.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C0OFmhPa.css">
+  <script type="module" crossorigin src="./assets/index-CI8JIN8i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DEVyySEk.css">
 <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
 <body data-room="sanctuary">
 <!-- Layer 0: WebGL Ambient Light & Paper-Grain Shader -->
   <canvas id="ambient-gl" aria-hidden="true"></canvas>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
   <!-- Layer 1: Clearly Visible Monumental Kinetic Background Date -->
   <div class="bg-date-stage" aria-hidden="true">
@@ -91,6 +92,12 @@
   <section id="milestone-overlay" class="milestone-overlay" aria-hidden="true" aria-label="Milestone" onclick="if(event.target===this) closeMilestone();">
     <div id="milestone-inner-root" class="milestone-card"></div>
   </section>
+
+  <!-- Night Whisper OLED Pitch-Black Capture Overlay -->
+  <section id="night-whisper-overlay" class="night-overlay" aria-hidden="true" aria-label="Night whisper"></section>
+
+  <!-- Darkroom 5-Minute Single-Seed Focus Chamber -->
+  <section id="darkroom-overlay" class="darkroom-overlay" aria-hidden="true" aria-label="Darkroom focus"></section>
 
   <!-- Quiet Hairline Toast with Undo -->
   <div id="toast-root" class="toast-host" aria-live="polite"></div>
