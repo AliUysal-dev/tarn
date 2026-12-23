@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TARN — Quiet Studio for Unfinished Work</title>
+  <meta name="description" content="Not a task list. Not an AI feed. A quiet private studio for unfinished ideas, voice fragments, and creative collisions." />
+  <meta name="theme-color" content="#E2E2DD" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="TARN" />
+  <meta property="og:title" content="TARN — Quiet Studio for Unfinished Work" />
+  <meta property="og:description" content="A quiet private room where raw ideas breathe, collide, and grow into finished work." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script type="module" crossorigin src="./assets/index-BVH3dric.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bj47YaYM.css">
+<link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+<body data-room="sanctuary">
+<!-- Layer 0: WebGL Ambient Light & Paper-Grain Shader -->
+  <canvas id="ambient-gl" aria-hidden="true"></canvas>
+
+  <!-- Layer 1: Clearly Visible Monumental Kinetic Background Date -->
+  <div class="bg-date-stage" aria-hidden="true">
+    <div class="bg-date-wrap">
+      <div id="bg-date-giant" class="bg-date-giant"></div>
+      <div id="bg-date-meta" class="bg-date-meta">2026 · MON</div>
+    </div>
+  </div>
+
+  <!-- Layer 2: Fixed Minimal Top Bar -->
+  <header class="top-bar">
+    <button type="button" id="brand-trigger" class="brand-mark" aria-label="Creative notes" aria-expanded="false">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.25"/>
+        <circle cx="8" cy="8" r="1.7" fill="currentColor"/>
+      </svg>
+      <span class="font-mono-quiet text-xs tracking-[0.28em] uppercase font-medium">TARN</span>
+    </button>
+
+    <div id="prefs-root" class="micro-strip" role="toolbar" aria-label="Controls">
+      <button type="button" id="color-trigger" class="swatch-trigger" aria-label="Colors" aria-expanded="false"></button>
+      <span class="strip-sep" aria-hidden="true"></span>
+      <button type="button" id="font-trigger" class="hdr-btn" style="font-family:var(--voice-font); font-size:14px;" aria-label="Typefaces" aria-expanded="false">Ag</button>
+      <span class="strip-sep" aria-hidden="true"></span>
+      <button type="button" id="lens-trigger" class="hdr-btn" aria-label="Search"></button>
+      <span class="strip-sep" aria-hidden="true"></span>
+      <button type="button" id="sound-trigger" class="hdr-btn" aria-label="Sound"></button>
+      <span class="strip-sep" aria-hidden="true"></span>
+      <button type="button" id="studio-trigger" class="hdr-btn" aria-label="Studio vault"></button>
+    </div>
+  </header>
+
+  <div id="popover-root" class="popover-host"></div>
+
+  <!-- Active Room Stage -->
+  <main id="room-root" class="room-stage"></main>
+
+  <!-- Quiet Bottom-Center 3-Room Switcher (○ · ◐ · ≡) -->
+  <nav id="room-dock" class="room-dock" aria-label="Rooms"></nav>
+
+  <!-- Global Full-Canvas Discovery Lens (/ or ⌘K) -->
+  <section id="discovery-lens" class="discovery-lens" aria-hidden="true" aria-label="Discovery Lens">
+    <div id="lens-inner-root" class="max-w-3xl mx-auto"></div>
+  </section>
+
+  <!-- Creative Field Notes & Methods Overlay (triggered by TARN mark) -->
+  <section id="creative-guide" class="guide-overlay" aria-hidden="true" aria-label="Creative notes" onclick="if(event.target===this) closeGuide();">
+    <div id="guide-inner-root" class="guide-shell"></div>
+  </section>
+
+  <!-- Studio Vault & Founding Pass Overlay -->
+  <section id="studio-sheet" class="studio-overlay" aria-hidden="true" aria-label="Studio vault" onclick="if(event.target===this) closeStudio();">
+    <div id="studio-inner-root" class="studio-card"></div>
+  </section>
+
+  <!-- Architectural Entrance Story & Private Sign-In -->
+  <section id="entrance-overlay" class="entrance-overlay" aria-hidden="true" aria-label="Welcome to Tarn">
+    <div id="entrance-inner-root" class="entrance-shell"></div>
+  </section>
+
+  <!-- Quiet 3-Step Live Walkthrough -->
+  <aside id="coach-strip" class="coach-strip is-hidden" aria-live="polite"></aside>
+
+  <!-- Water-Drop Ripple Stage -->
+  <div id="ripple-stage" aria-hidden="true"></div>
+
+  <!-- Edition Milestone Reveal -->
+  <section id="milestone-overlay" class="milestone-overlay" aria-hidden="true" aria-label="Milestone" onclick="if(event.target===this) closeMilestone();">
+    <div id="milestone-inner-root" class="milestone-card"></div>
+  </section>
+
+  <!-- Quiet Hairline Toast with Undo -->
+  <div id="toast-root" class="toast-host" aria-live="polite"></div>
+
+  <!-- Printable Field Zine Container -->
+  <div id="zine-print-root"></div>
+</body>
+</html>
