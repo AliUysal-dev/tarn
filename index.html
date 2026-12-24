@@ -13,8 +13,8 @@
   <meta property="og:description" content="A quiet private room where raw ideas breathe, collide, and grow into finished work." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <script type="module" crossorigin src="./assets/index-CX78l4pP.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DEVyySEk.css">
+  <script type="module" crossorigin src="./assets/index-gc3VlXLA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-qi8cmv3n.css">
 <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
 <body data-room="sanctuary">
 <!-- Layer 0: WebGL Ambient Light & Paper-Grain Shader -->
@@ -75,6 +75,11 @@
   <!-- Studio Vault & Founding Pass Overlay -->
   <section id="studio-sheet" class="studio-overlay" aria-hidden="true" aria-label="Studio vault" onclick="if(event.target===this) closeStudio();">
     <div id="studio-inner-root" class="studio-card"></div>
+  </section>
+
+  <!-- Privacy Policy & KVKK Notice Overlay -->
+  <section id="privacy-sheet" class="studio-overlay" style="z-index:84;" aria-hidden="true" aria-label="Privacy policy" onclick="if(event.target===this) closePrivacy();">
+    <div id="privacy-inner-root" class="studio-card" style="background-color:var(--canvas);"></div>
   </section>
 
   <!-- Architectural Entrance Story & Private Sign-In -->
