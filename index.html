@@ -4,17 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TARN — Quiet Studio for Unfinished Work</title>
-  <meta name="description" content="Not a task list. Not an AI feed. A quiet private studio for unfinished ideas, voice fragments, and creative collisions." />
+  <meta name="description" content="Keep your notes app for quick lists. Open TARN — a quiet, zero-dopamine companion room to focus, collide messy ideas, and finish real work." />
   <meta name="theme-color" content="#E2E2DD" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="TARN" />
   <meta property="og:title" content="TARN — Quiet Studio for Unfinished Work" />
-  <meta property="og:description" content="A quiet private room where raw ideas breathe, collide, and grow into finished work." />
+  <meta property="og:description" content="Keep your notes app for quick lists. Open TARN — a quiet, zero-dopamine companion room to focus, collide messy ideas, and finish real work." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <script type="module" crossorigin src="./assets/index-Dzw42o47.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ShP5rUD5.css">
+  <script type="module" crossorigin src="./assets/index-B1--5io3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-KgDKyWok.css">
 <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
 <body data-room="sanctuary">
 <!-- Layer 0: WebGL Ambient Light & Paper-Grain Shader -->
@@ -80,6 +80,11 @@
   <!-- Privacy Policy & KVKK Notice Overlay -->
   <section id="privacy-sheet" class="studio-overlay" style="z-index:84;" aria-hidden="true" aria-label="Privacy policy" onclick="if(event.target===this) closePrivacy();">
     <div id="privacy-inner-root" class="studio-card" style="background-color:var(--canvas);"></div>
+  </section>
+
+  <!-- Companion Note Importer Overlay (Apple Notes / Notepad / .txt / .md) -->
+  <section id="import-sheet" class="studio-overlay" style="z-index:84;" aria-hidden="true" aria-label="Import messy notes" onclick="if(event.target===this) closeNoteImporter();">
+    <div id="import-inner-root" class="studio-card" style="background-color:var(--canvas);"></div>
   </section>
 
   <!-- Architectural Entrance Story & Private Sign-In -->
